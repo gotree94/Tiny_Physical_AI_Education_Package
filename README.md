@@ -10,11 +10,11 @@
 
 ![Tiny Physical AI 교육 플랫폼 개요](images/tiny_physical_ai_overview.png)
 
-![](Tiny-Physical-AI-교육-로드맵-인포그래픽.png)
+![](img/Tiny-Physical-AI-교육-로드맵-인포그래픽.png)
 
-![](Tiny-Physical-AI-종합-교육-로드맵.png)
+![](img/Tiny-Physical-AI-종합-교육-로드맵.png)
 
-![](피지컬-AI-교육-플랫폼-로드맵.png)
+![](img/피지컬-AI-교육-플랫폼-로드맵.png)
 
 ---
 
