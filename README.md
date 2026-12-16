@@ -5,7 +5,7 @@
 
 - 문서 버전: 1.0
 - 작성 기준: 2026-12
-- 대상 과정: 2~3일 / 4~5일 / 3~4주
+- 대상 과정: 2 ~ 3일 / 4 ~ 5일 / 3 ~ 4주
 - 전문 분야: Tiny Alpamayo / Tiny VLA / Tiny AGV·AMR / Integrated Physical AI
 
 ![Tiny Physical AI 교육 플랫폼 개요](images/tiny_physical_ai_overview.png)
